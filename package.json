@@ -1,0 +1,10 @@
+{
+  "name": "graph-adjacency-list",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Graph with adjacency list, DFS and BFS",
+  "main": "src/graph.js",
+  "scripts": {
+    "start": "node src/test.js"
+  }
+}
